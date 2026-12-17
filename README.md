@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Output-JSON-0d1117?style=flat-square&logo=json&logoColor=00ff66" />
 </p>
 
-Script Node.js simpel buat ngambil data halaman publik dari website pakai `cheerio`. Udah ada cek `robots.txt`, jeda antar request, sama batas kedalaman biar nggak spam.
+Script Node.js simpel buat ngambil data halaman publik dari website pakai `cheerio`.
 
 ## Cara pakai
 
@@ -39,11 +39,9 @@ Jalanin:
 node scrape.js
 ```
 
-Hasilnya langsung kesimpen di `hasil.json` (isinya judul, deskripsi, h1–h3, link internal/eksternal, gambar, script, css, sama cuplikan teks).
+Hasilnya langsung kesimpen di `hasil.json`
 
 ---
-
-Pakai buat situs publik yang ngebolehin scraping aja (misalnya `books.toscrape.com`). Jangan lupa masukin `hasil.json` sama `node_modules/` ke `.gitignore` sebelum di-push.
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff66,60:003314,100:0d1117&height=90&section=footer" width="100%" />
